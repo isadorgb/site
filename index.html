@@ -33,18 +33,6 @@ h1 {
   display: flex;
   flex-direction: column;
 }
-.foto {
-  background: #e0e0e0;
-  height: 160px;
-  border-radius: 8px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: #555;
-  margin-bottom: 10px;
-  font-size: 14px;
-  text-align: center;
-}
 .badge {
   background: orange;
   color: #fff;
@@ -83,23 +71,21 @@ h1 {
 
 <script>
 const apartamentos = [
-  {titulo:"3 Quartos – Zona 07",local:"Zona 07 – Maringá",valor:1000,m2:80,sacada:"Não informado",mobilia:"Não",garagem:"1 vaga",pets:"Não informado",link:"https://www.leloimoveis.com.br/imovel/apartamento-3-quartos-zona-07-maringa-1-vaga-80m2-locacao-rs-1000/79900/04105.001"},
-  {titulo:"2 Quartos – Zona 07",local:"Zona 07 – Maringá",valor:1500,m2:115,sacada:"Sim",mobilia:"Não",garagem:"1 vaga",pets:"Não informado",link:"https://www.leloimoveis.com.br/imovel/apartamento-2-quartos-zona-07-maringa-1-vaga-115m2-locacao-rs-1500/79900/02061.001"},
-  {titulo:"2 Quartos – Zona 07",local:"Zona 07 – Maringá",valor:1350,m2:93,sacada:"Não informado",mobilia:"Não",garagem:"1 vaga",pets:"Não informado",link:"https://www.leloimoveis.com.br/imovel/apartamento-2-quartos-zona-07-maringa-1-vaga-93m2-locacao-rs-1350/79900/05281.001"},
-  {titulo:"2 Quartos – Zona 07",local:"Zona 07 – Maringá",valor:1350,m2:120,sacada:"Não informado",mobilia:"Não",garagem:"1 vaga",pets:"Não informado",link:"https://www.leloimoveis.com.br/imovel/apartamento-2-quartos-zona-07-maringa-1-vaga-120m2-locacao-rs-1350/79900/02033.002"},
-  {titulo:"3 Quartos – Zona 07",local:"Zona 07 – Maringá",valor:1300,m2:96,sacada:"Não informado",mobilia:"Não",garagem:"1 vaga",pets:"Não informado",link:"https://www.leloimoveis.com.br/imovel/apartamento-3-quartos-zona-07-maringa-1-vaga-96m2-locacao-rs-1300/79900/06020.001"},
-  {titulo:"3 Quartos – Zona 07",local:"Zona 07 – Maringá",valor:1000,m2:80,sacada:"Não informado",mobilia:"Não",garagem:"1 vaga",pets:"Não informado",link:"https://www.leloimoveis.com.br/imovel/apartamento-3-quartos-zona-07-maringa-1-vaga-80m2-locacao-rs-1000/79900/04105.001"},
-  {titulo:"3 Quartos – Parque Cidade Nova",local:"Maringá",valor:1300,m2:72,sacada:"Não informado",mobilia:"Não informado",garagem:"1 vaga",pets:"Não informado",link:"https://www.leloimoveis.com.br/imovel/apartamento-3-quartos-parque-res-cidade-nova-maringa-1-vaga-72m2-locacao-rs-1300/79900/06104.001"},
-  {titulo:"2 Quartos – Zona 07",local:"Zona 07 – Maringá",valor:1350,m2:60,sacada:"Não",mobilia:"Parcial",garagem:"1 vaga",pets:"Não informado",link:"https://www.zapimoveis.com.br/imovel/aluguel-apartamento-2-quartos-com-area-de-servico-zona-07-maringa-pr-60m2-id-2850496516/"},
-  {titulo:"2 Quartos – Zona 07",local:"Zona 07 – Maringá",valor:1400,m2:60,sacada:"Não informado",mobilia:"Não informado",garagem:"Não informado",pets:"Não informado",link:"https://rentola.com.br/listings/apartamento-para-alugar-com-2-quartos-em-zona-07-maringa-pr-p30d88f"},
-  {titulo:"2 Quartos – Jardim São Silvestre",local:"Maringá",valor:1300,m2:55,sacada:"Não informado",mobilia:"Não informado",garagem:"Não informado",pets:"Não informado",link:"https://rentola.com.br/listings/apartamento-para-alugar-com-2-quartos-em-jardim-sao-silvestre-maringa-pr-p448af3"},
-  {titulo:"2 Quartos – Zona 07",local:"Zona 07 – Maringá",valor:1200,m2:44,sacada:"Não informado",mobilia:"Não informado",garagem:"Não informado",pets:"Não informado",link:"https://pr.olx.com.br/regiao-de-maringa/imoveis/apartamento-a-venda-e-para-alugar-em-maringa-zona-7-com-2-quartos-com-44-m-1415272346"},
-  {titulo:"2 Quartos – Ville Esperance",local:"Zona 07 – Maringá",valor:1300,m2:60,sacada:"Não",mobilia:"Parcial",garagem:"1 vaga",pets:"Não informado",link:"https://pr.olx.com.br/regiao-de-maringa/imoveis/apartamento-para-alugar-em-maringa-zona-07-com-2-quartos-com-60-m-ville-esperance-1453093343"},
-  {titulo:"3 Quartos – Vila Bosque",local:"Maringá",valor:1500,m2:68,sacada:"Sim",mobilia:"Não informado",garagem:"Não informado",pets:"Não informado",link:"https://www.zapimoveis.com.br/imovel/aluguel-apartamento-3-quartos-com-churrasqueira-vila-bosque-maringa-pr-68m2-id-2844386362/"},
-  {titulo:"2 Quartos – Zona 07",local:"Zona 07 – Maringá",valor:1250,m2:55,sacada:"Não informado",mobilia:"Não informado",garagem:"Não informado",pets:"Não informado",link:"https://pr.olx.com.br/regiao-de-maringa/imoveis/apartamento-zona-07-1459477722"}
+  {titulo:"3 Quartos – Zona 07",local:"Zona 07 – Maringá",valor:1000,condominio:"Não informado",m2:80,sacada:"Não informado",mobilia:"Não",garagem:"1 vaga",pets:"Não informado",link:"https://www.leloimoveis.com.br/imovel/apartamento-3-quartos-zona-07-maringa-1-vaga-80m2-locacao-rs-1000/79900/04105.001"},
+  {titulo:"2 Quartos – Zona 07",local:"Zona 07 – Maringá",valor:1500,condominio:"Não informado",m2:115,sacada:"Sim",mobilia:"Não",garagem:"1 vaga",pets:"Não informado",link:"https://www.leloimoveis.com.br/imovel/apartamento-2-quartos-zona-07-maringa-1-vaga-115m2-locacao-rs-1500/79900/02061.001"},
+  {titulo:"2 Quartos – Zona 07",local:"Zona 07 – Maringá",valor:1350,condominio:"Não informado",m2:93,sacada:"Não informado",mobilia:"Não",garagem:"1 vaga",pets:"Não informado",link:"https://www.leloimoveis.com.br/imovel/apartamento-2-quartos-zona-07-maringa-1-vaga-93m2-locacao-rs-1350/79900/05281.001"},
+  {titulo:"2 Quartos – Zona 07",local:"Zona 07 – Maringá",valor:1350,condominio:"Não informado",m2:120,sacada:"Não informado",mobilia:"Não",garagem:"1 vaga",pets:"Não informado",link:"https://www.leloimoveis.com.br/imovel/apartamento-2-quartos-zona-07-maringa-1-vaga-120m2-locacao-rs-1350/79900/02033.002"},
+  {titulo:"3 Quartos – Zona 07",local:"Zona 07 – Maringá",valor:1300,condominio:"Não informado",m2:96,sacada:"Não informado",mobilia:"Não",garagem:"1 vaga",pets:"Não informado",link:"https://www.leloimoveis.com.br/imovel/apartamento-3-quartos-zona-07-maringa-1-vaga-96m2-locacao-rs-1300/79900/06020.001"},
+  {titulo:"3 Quartos – Parque Cidade Nova",local:"Maringá",valor:1300,condominio:"Não informado",m2:72,sacada:"Não informado",mobilia:"Não informado",garagem:"1 vaga",pets:"Não informado",link:"https://www.leloimoveis.com.br/imovel/apartamento-3-quartos-parque-res-cidade-nova-maringa-1-vaga-72m2-locacao-rs-1300/79900/06104.001"},
+  {titulo:"2 Quartos – Zona 07",local:"Zona 07 – Maringá",valor:1350,condominio:"Não informado",m2:60,sacada:"Não",mobilia:"Parcial",garagem:"1 vaga",pets:"Não informado",link:"https://www.zapimoveis.com.br/imovel/aluguel-apartamento-2-quartos-com-area-de-servico-zona-07-maringa-pr-60m2-id-2850496516/"},
+  {titulo:"2 Quartos – Jardim São Silvestre",local:"Maringá",valor:1300,condominio:"Não informado",m2:55,sacada:"Não informado",mobilia:"Não informado",garagem:"Não informado",pets:"Não informado",link:"https://rentola.com.br/listings/apartamento-para-alugar-com-2-quartos-em-jardim-sao-silvestre-maringa-pr-p448af3"},
+  {titulo:"2 Quartos – Zona 07",local:"Zona 07 – Maringá",valor:1200,condominio:"Não informado",m2:44,sacada:"Não informado",mobilia:"Não informado",garagem:"Não informado",pets:"Não informado",link:"https://pr.olx.com.br/regiao-de-maringa/imoveis/apartamento-a-venda-e-para-alugar-em-maringa-zona-7-com-2-quartos-com-44-m-1415272346"},
+  {titulo:"2 Quartos – Ville Esperance",local:"Zona 07 – Maringá",valor:1300,condominio:"Não informado",m2:60,sacada:"Não",mobilia:"Parcial",garagem:"1 vaga",pets:"Não informado",link:"https://pr.olx.com.br/regiao-de-maringa/imoveis/apartamento-para-alugar-em-maringa-zona-07-com-2-quartos-com-60-m-ville-esperance-1453093343"},
+  {titulo:"3 Quartos – Vila Bosque",local:"Maringá",valor:1500,condominio:"Não informado",m2:68,sacada:"Sim",mobilia:"Não informado",garagem:"Não informado",pets:"Não informado",link:"https://www.zapimoveis.com.br/imovel/aluguel-apartamento-3-quartos-com-churrasqueira-vila-bosque-maringa-pr-68m2-id-2844386362/"},
+  {titulo:"2 Quartos – Zona 07",local:"Zona 07 – Maringá",valor:1250,condominio:"Não informado",m2:55,sacada:"Não informado",mobilia:"Não informado",garagem:"Não informado",pets:"Não informado",link:"https://pr.olx.com.br/regiao-de-maringa/imoveis/apartamento-zona-07-1459477722"}
 ];
 
-// calcula custo-benefício
+// cálculo do melhor custo-benefício
 apartamentos.forEach(a => a.custo = a.valor / a.m2);
 const melhor = apartamentos.reduce((a,b) => a.custo < b.custo ? a : b);
 
@@ -109,10 +95,10 @@ apartamentos.forEach(ap => {
   lista.innerHTML += `
   <div class="card">
     ${ap === melhor ? '<div class="badge">⭐ Melhor custo-benefício</div>' : ''}
-    <div class="foto">Fotos reais disponíveis no anúncio</div>
     <h3>${ap.titulo}</h3>
     <div class="info"><strong>Localização:</strong> ${ap.local}</div>
-    <div class="info"><strong>Valor:</strong> R$ ${ap.valor}</div>
+    <div class="info"><strong>Aluguel:</strong> R$ ${ap.valor}</div>
+    <div class="info"><strong>Condomínio:</strong> ${ap.condominio}</div>
     <div class="info"><strong>M²:</strong> ${ap.m2} m²</div>
     <div class="info"><strong>Sacada:</strong> ${ap.sacada}</div>
     <div class="info"><strong>Mobília:</strong> ${ap.mobilia}</div>
